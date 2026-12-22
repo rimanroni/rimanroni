@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none" role="img" aria-label="Roni Riman — Founder and Lead Architect at Next Digital Stack">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090A0D"/>
+      <stop offset="55%" stop-color="#101218"/>
+      <stop offset="100%" stop-color="#090A0D"/>
+    </linearGradient>
+    <radialGradient id="emGlow" cx="78%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stoneGlow" cx="15%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#E6E5E1" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#E6E5E1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161922"/>
+      <stop offset="100%" stop-color="#0D0F14"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="65%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6E5E1" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Architectural Obsidian Canvas -->
+  <rect width="1200" height="330" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="330" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="330" rx="14" fill="url(#emGlow)"/>
+  <rect width="1200" height="330" rx="14" fill="url(#stoneGlow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="13.25" stroke="#E6E5E1" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Editorial Telemetry Bar -->
+  <line x1="0" y1="54" x2="1200" y2="54" stroke="#E6E5E1" stroke-opacity="0.1"/>
+  <circle cx="44" cy="27" r="4.5" fill="#10B981"/>
+  <circle cx="44" cy="27" r="9" fill="#10B981" fill-opacity="0.18"/>
+  <text x="64" y="31" fill="#F4F4F5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2.2">NEXT DIGITAL STACK</text>
+  <text x="278" y="31" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">// FOUNDER &amp; LEAD SOFTWARE ARCHITECT</text>
+
+  <rect x="974" y="14" width="186" height="26" rx="4" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.38"/>
+  <circle cx="991" cy="27" r="3.5" fill="#34D399"/>
+  <text x="1004" y="31" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">DHAKA · BD · LIVE</text>
+
+  <!-- Left Sculptural Typography -->
+  <rect x="44" y="88" width="84" height="3" fill="url(#accentLine)"/>
+  <text x="44" y="156" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.6">RONI RIMAN</text>
+  <text x="44" y="192" fill="#D4D4D8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">Full-Stack E-Commerce Systems · Conversion &amp; Automation Architect</text>
+  <text x="44" y="220" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5">Building Bangladesh’s fastest self-hosted commerce stack: NextStore Pro, NextLanding Pro &amp; OTA Cloud.</text>
+
+  <!-- Bottom Editorial Spec Pills -->
+  <g transform="translate(44, 248)">
+    <rect x="0" y="0" width="174" height="36" rx="4" fill="#E6E5E1"/>
+    <text x="16" y="22.5" fill="#090A0D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">NEXTSTORE PRO v1.2</text>
+
+    <rect x="186" y="0" width="186" height="36" rx="4" fill="#161922" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="202" y="22.5" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">NEXTLANDING PRO v1.0</text>
+
+    <rect x="384" y="0" width="172" height="36" rx="4" fill="#161922" stroke="#E11D48" stroke-opacity="0.5"/>
+    <circle cx="400" cy="18" r="3.5" fill="#E11D48"/>
+    <text x="412" y="22.5" fill="#FDA4AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">META CAPI v21.0</text>
+  </g>
+
+  <!-- Right Floating Architectural Telemetry Monolith Card -->
+  <g transform="translate(778, 82)">
+    <rect x="0" y="0" width="382" height="214" rx="10" fill="url(#cardGrad)" stroke="#E6E5E1" stroke-opacity="0.16" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="214" rx="2" fill="#10B981"/>
+    <text x="22" y="30" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">SYSTEM TELEMETRY · 2027</text>
+    <circle cx="356" cy="26" r="4" fill="#E11D48"/>
+    <line x1="22" y1="44" x2="360" y2="44" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+    <!-- Row 1 -->
+    <text x="22" y="74" fill="#A1A1AA" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Storefront &amp; Builder</text>
+    <text x="360" y="74" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">20 Themes · 289 Widgets</text>
+    <line x1="22" y1="88" x2="360" y2="88" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+    <!-- Row 2 -->
+    <text x="22" y="116" fill="#A1A1AA" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Checkout Pro Engine</text>
+    <text x="360" y="116" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">24 Skins · 20 Thank You</text>
+    <line x1="22" y1="130" x2="360" y2="130" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+    <!-- Row 3 -->
+    <text x="22" y="158" fill="#A1A1AA" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">BD Fraud Defense</text>
+    <text x="360" y="158" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">Steadfast · Pathao · RedX</text>
+    <line x1="22" y1="172" x2="360" y2="172" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+    <!-- Row 4 -->
+    <text x="22" y="198" fill="#A1A1AA" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Deployment &amp; Updates</text>
+    <text x="360" y="198" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">1-Click GitHub OTA</text>
+  </g>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="The Rail — Next Digital Stack Flagship Product Architecture">
+  <defs>
+    <linearGradient id="stoneBg" x1="0" y1="0" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEEDE9"/>
+      <stop offset="55%" stop-color="#E6E5E1"/>
+      <stop offset="100%" stop-color="#D7D6D0"/>
+    </linearGradient>
+    <radialGradient id="floorSh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#09090B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14161D"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
+    </linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E3429"/>
+      <stop offset="100%" stop-color="#071B15"/>
+    </linearGradient>
+    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#451926"/>
+      <stop offset="100%" stop-color="#210B12"/>
+    </linearGradient>
+    <linearGradient id="c4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECEBE6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm Architectural Stone Gallery Backdrop (Exact v3.0 Main Portal Palette!) -->
+  <rect width="1200" height="320" rx="14" fill="url(#stoneBg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="13.25" stroke="#09090B" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Header Label -->
+  <text x="36" y="34" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2">THE RAIL · FLAGSHIP ARCHITECTURE</text>
+  <text x="1164" y="34" text-anchor="end" fill="#09090B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">01 — 04 · SELF-HOSTED ECOSYSTEM</text>
+
+  <!-- Physical Black Horizontal Rail Bar -->
+  <rect x="0" y="56" width="1200" height="4" fill="#09090B"/>
+
+  <!-- Card 01: NextStore Pro (Elevated Active Piece) -->
+  <g transform="translate(36, 56)">
+    <line x1="130" y1="4" x2="130" y2="24" stroke="#18181B" stroke-width="2"/>
+    <circle cx="130" cy="2" r="5.5" fill="#E11D48" stroke="#09090B" stroke-width="1.8"/>
+    <ellipse cx="130" cy="236" rx="108" ry="9" fill="url(#floorSh)"/>
+    <rect x="0" y="20" width="260" height="196" rx="4" fill="url(#c1)" stroke="#09090B" stroke-width="1.5"/>
+    <rect x="18" y="36" width="224" height="84" rx="4" fill="#1B1F2A" stroke="#10B981" stroke-opacity="0.4"/>
+    <rect x="234" y="36" width="4" height="84" fill="#10B981"/>
+    <text x="30" y="60" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">01 · STOREFRONT</text>
+    <text x="30" y="96" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="800">20 Themes</text>
+    <text x="18" y="152" fill="#FFFFFF" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800">NextStore Pro</text>
+    <text x="18" y="175" fill="#A1A1AA" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Full E-Commerce + 289 Widgets</text>
+    <text x="18" y="199" fill="#34D399" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">v1.2.38 · 64-District COD</text>
+  </g>
+
+  <!-- Card 02: NextLanding Pro -->
+  <g transform="translate(325, 56)">
+    <line x1="130" y1="4" x2="130" y2="30" stroke="#18181B" stroke-width="2"/>
+    <circle cx="130" cy="2" r="5" fill="#E6E5E1" stroke="#09090B" stroke-width="2"/>
+    <ellipse cx="130" cy="238" rx="105" ry="8" fill="url(#floorSh)"/>
+    <rect x="0" y="28" width="260" height="192" rx="4" fill="url(#c2)" stroke="#09090B" stroke-opacity="0.25"/>
+    <rect x="18" y="44" width="224" height="80" rx="4" fill="#134536" stroke="#34D399" stroke-opacity="0.35"/>
+    <text x="30" y="68" fill="#A7F3D0" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">02 · F-COMMERCE</text>
+    <text x="30" y="102" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="800">Unlimited LP</text>
+    <text x="18" y="156" fill="#FFFFFF" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800">NextLanding Pro</text>
+    <text x="18" y="179" fill="#A7F3D0" fill-opacity="0.82" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Facebook Ads Funnel Edition</text>
+    <text x="18" y="203" fill="#34D399" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">v1.0.7 · 1-Click Homepage</text>
+  </g>
+
+  <!-- Card 03: Checkout Pro + Fraud Shield -->
+  <g transform="translate(614, 56)">
+    <line x1="130" y1="4" x2="130" y2="30" stroke="#18181B" stroke-width="2"/>
+    <circle cx="130" cy="2" r="5" fill="#E6E5E1" stroke="#09090B" stroke-width="2"/>
+    <ellipse cx="130" cy="238" rx="105" ry="8" fill="url(#floorSh)"/>
+    <rect x="0" y="28" width="260" height="192" rx="4" fill="url(#c3)" stroke="#09090B" stroke-opacity="0.25"/>
+    <rect x="18" y="44" width="224" height="80" rx="4" fill="#5A1E30" stroke="#FDA4AF" stroke-opacity="0.3"/>
+    <text x="30" y="68" fill="#FECDD3" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">03 · CHECKOUT &amp; SHIELD</text>
+    <text x="30" y="102" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="21" font-weight="800">24 Skins · 90.5%</text>
+    <text x="18" y="156" fill="#FFFFFF" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800">Checkout &amp; Fraud AI</text>
+    <text x="18" y="179" fill="#FECDD3" fill-opacity="0.82" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Steadfast · Pathao · RedX Ratio</text>
+    <text x="18" y="203" fill="#FDA4AF" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">20 Thank You + Sticky Bar</text>
+  </g>
+
+  <!-- Card 04: License & OTA Cloud -->
+  <g transform="translate(903, 56)">
+    <line x1="130" y1="4" x2="130" y2="30" stroke="#18181B" stroke-width="2"/>
+    <circle cx="130" cy="2" r="5" fill="#E6E5E1" stroke="#09090B" stroke-width="2"/>
+    <ellipse cx="130" cy="238" rx="105" ry="8" fill="url(#floorSh)"/>
+    <rect x="0" y="28" width="260" height="192" rx="4" fill="url(#c4)" stroke="#09090B" stroke-opacity="0.22"/>
+    <rect x="18" y="44" width="224" height="80" rx="4" fill="#E6E5E1" stroke="#09090B" stroke-opacity="0.12"/>
+    <text x="30" y="68" fill="#52525B" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">04 · CAPI &amp; OTA CLOUD</text>
+    <text x="30" y="102" fill="#09090B" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="800">v21.0 · OTA</text>
+    <text x="18" y="156" fill="#09090B" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800">Meta CAPI + License</text>
+    <text x="18" y="179" fill="#52525B" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Per-Page Dataset + Auto Updates</text>
+    <text x="18" y="203" fill="#059669" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">Zero-Downtime Rollback</text>
+  </g>
+</svg>
