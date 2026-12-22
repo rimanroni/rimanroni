@@ -102,10 +102,10 @@ I'm **Roni Riman** — Computer Engineer, Full-Stack Developer, and Founder of *
 
 <div align="center">
 
-<a href="https://linkedin.com/in/riman-roni" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-riman--roni-090A0D?style=for-the-badge&logo=linkedin&logoColor=E6E5E1" alt="LinkedIn" /></a>
-<a href="https://fb.com/roniriman100" target="_blank"><img src="https://img.shields.io/badge/Facebook-roniriman100-090A0D?style=for-the-badge&logo=facebook&logoColor=E6E5E1" alt="Facebook" /></a>
-<a href="https://twitter.com/rr_riman" target="_blank"><img src="https://img.shields.io/badge/X_Twitter-%40rr__riman-090A0D?style=for-the-badge&logo=x&logoColor=E6E5E1" alt="X / Twitter" /></a>
-<a href="https://instagram.com/rimanroni1" target="_blank"><img src="https://img.shields.io/badge/Instagram-rimanroni1-090A0D?style=for-the-badge&logo=instagram&logoColor=E6E5E1" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/rony-riman-445b00236" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Rony_Riman-090A0D?style=for-the-badge&logo=linkedin&logoColor=E6E5E1" alt="LinkedIn" /></a>
+<a href="https://www.facebook.com/roniriman100" target="_blank"><img src="https://img.shields.io/badge/Facebook-roniriman100-090A0D?style=for-the-badge&logo=facebook&logoColor=E6E5E1" alt="Facebook" /></a>
+<a href="https://x.com/rimanroni386" target="_blank"><img src="https://img.shields.io/badge/X_Twitter-%40rimanroni386-090A0D?style=for-the-badge&logo=x&logoColor=E6E5E1" alt="X / Twitter" /></a>
+<a href="https://www.instagram.com/rimanroni1" target="_blank"><img src="https://img.shields.io/badge/Instagram-rimanroni1-090A0D?style=for-the-badge&logo=instagram&logoColor=E6E5E1" alt="Instagram" /></a>
 
 <br />
 <br />
